@@ -219,7 +219,7 @@ Administración del cierre de sesión.
 # 📂 Estructura del proyecto
 
 ```bash
-GoogleLoginFrontend/
+FrontEndGoogle/
 │
 ├── public/
 │
@@ -265,7 +265,7 @@ GoogleLoginFrontend/
 ## 1️⃣ Clonar repositorio
 
 ```bash
-git clone https://github.com/isairey/GoogleLoginFrontend.git
+git clone https://github.com/isairey/FrontEndGoogle.git
 ```
 
 ---
@@ -273,7 +273,7 @@ git clone https://github.com/isairey/GoogleLoginFrontend.git
 ## 2️⃣ Entrar al proyecto
 
 ```bash
-cd GoogleLoginFrontend
+cd FrontEndGoogle
 ```
 
 ---
